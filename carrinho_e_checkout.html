@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sports PH`s Store - Carrinho & Pagamento Seguro</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container nav-content">
+            <div class="logo"><a href="index.html">SPORT UNIFORMS</a></div>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="futebol.html">Futebol</a></li>
+                    <li><a href="basquete.html">Basquete</a></li>
+                    <li><a href="carrinho_e_checkout.html">Carrinho (Simulação)</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="checkout-page">
+        <div class="container">
+            <h1>Seu Carrinho e Finalização</h1>
+
+            <div class="security-disclaimer">
+                <h2>⚠️ ALERTA DE SEGURANÇA (MOCKUP)</h2>
+                <p><strong>Atenção:</strong> Este é um layout de demonstração estático. Em um site de e-commerce real, nenhuma informação sensível seria processada diretamente em HTML/Frontend. O processamento de pagamentos seguro exige um servidor (backend), criptografia SSL/TLS e integrações PCI-Compliant.</p>
+                <p><strong>Por segurança e conformidade, este formulário NÃO coleta dados reais de CPF ou Cartão de Crédito.</strong></p>
+            </div>
+
+            <div class="checkout-grid">
+                <div>
+                    <div class="cart-summary">
+                        <h2>1. Resumo do Carrinho</h2>
+                        <table class="cart-table">
+                            <thead>
+                                <tr>
+                                    <th>Produto</th>
+                                    <th>Preço Unitário</th>
+                                    <th>Quantidade</th>
+                                    <th>Subtotal</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Camisa Time Vingador (Home)</td>
+                                    <td>R$ 219,90</td>
+                                    <td>1</td>
+                                    <td>R$ 219,90</td>
+                                </tr>
+                                <tr>
+                                    <td>Regata Midnight Star (Azul Marinho)</td>
+                                    <td>R$ 189,90</td>
+                                    <td>1</td>
+                                    <td>R$ 189,90</td>
+                                </tr>
+                                <tr>
+                                    <td colspan="3" class="cart-total">Total (R$):</td>
+                                    <td class="cart-total">R$ 409,80</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="user-form">
+                        <h2>2. Informações de Entrega</h2>
+                        <form action="#" onsubmit="return false;">
+                            <div class="form-group">
+                                <label for="nome">Nome Completo</label>
+                                <input type="text" id="nome" name="nome" placeholder="Seu Nome Completo" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">E-mail</label>
+                                <input type="email" id="email" name="email" placeholder="email@exemplo.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="telefone">Telefone</label>
+                                <input type="tel" id="telefone" name="telefone" placeholder="(XX) XXXXX-XXXX" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="cep">CEP</label>
+                                <input type="text" id="cep" name="cep" placeholder="XXXXX-XXX" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="endereco">Endereço (Rua, Número, Bairro)</label>
+                                <input type="text" id="endereco" name="endereco" placeholder="Rua Exemplo, 123, Centro" required>
+                            </div>
+                            </form>
+                    </div>
+                </div>
+
+                <div class="payment-sidebar">
+                    <div class="payment-simulation">
+                        <h2>3. Simulação de Pagamento</h2>
+                        
+                        <h3>Formas Aceitas (Apenas Nomes):</h3>
+                        <ul>
+                            <li>Cartão de Crédito (Visa, Mastercard, Elo)</li>
+                            <li>Boleto Bancário</li>
+                            <li>PIX (Transferência Instantânea)</li>
+                        </ul>
+
+                        <h3>Estrutura de Pagamento (Fictícia):</h3>
+                        <form id="payment-form" onsubmit="event.preventDefault(); showSuccessMessage();">
+                            <div class="form-group">
+                                <label for="card-number">Número do Cartão (Simulado)</label>
+                                <input type="text" id="card-number" placeholder="XXXX XXXX XXXX XXXX" maxlength="19">
+                                <small>Apenas para demonstração de layout, não insira dados reais.</small>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="installments">Parcelas</label>
+                                <select id="installments" name="installments">
+                                    <option value="1">1x Sem Juros</option>
+                                    <option value="3">3x Sem Juros</option>
+                                    <option value="6">6x com juros</option>
+                                </select>
+                            </div>
+                            
+                            <button type="submit" class="btn" style="width: 100%; margin-top: 15px;">Finalizar Compra (Simulado)</button>
+                        </form>
+                        
+                        <p id="simulation-success" class="simulation-msg">✅ Pedido n° #76445 Criado! Aguardando Confirmação do Pagamento (Simulação).</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; 2025 Sport Uniforms Store. Mockup Estático.</p>
+            <div>
+                <a href="#">Facebook</a>
+                <a href="#">Instagram</a>
+                <a href="#">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function showSuccessMessage() {
+            document.getElementById('simulation-success').style.display = 'block';
+            alert('Simulação de Compra Finalizada com Sucesso! (Nenhum dado real foi enviado)');
+        }
+    </script>
+</body>
+</html>
